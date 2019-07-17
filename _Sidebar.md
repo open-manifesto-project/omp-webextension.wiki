@@ -1,4 +1,4 @@
 * Home
-   1. [User guide](../user-guide)
-   2. [Developer guide](../developer-guide)
-   3. [Contributor guide](../contributor-guide)
+   1. [User guide](https://github.com/open-manifesto-project/omp-webextension/wiki/user-guide)
+   2. [Developer guide](https://github.com/open-manifesto-project/omp-webextension/wiki/developer-guide)
+   3. [Contributor guide](https://github.com/open-manifesto-project/omp-webextension/wiki/contributor-guide)
