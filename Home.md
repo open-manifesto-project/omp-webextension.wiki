@@ -1,8 +1,8 @@
 # Open Manifesto Project Webextension
 
-## [User wiki](User-wiki)
+## [User guide](User-guide)
 
-## [Developer wiki](Developer-wiki)
+## [Developer guide](Developer-guide)
 
 ## [Contributor guide](Contributor-guide)
 
