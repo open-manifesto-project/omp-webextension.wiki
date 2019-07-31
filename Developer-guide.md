@@ -1,8 +1,3 @@
-# Open Manifesto Project webextension
-
-Currently under heavy development. For testing purposes see the [developer guide](https://github.com/open-manifesto-project/omp-webextension/wiki/Developer-guide).
-
-
 # Dependencies
 - python3
 - virtualenv
